@@ -15,9 +15,8 @@ Als startopdracht modelleren we twee fietsers. Doorloop de bovenstaande drie sta
 
 
 ```python
-#Answer exercise 1
-{figure} ../figures/schets.png
-
+#Answers exercise 1
+```{figure} ../figures/fietsers.png
 ```
 
 ## Numerieke modellen
